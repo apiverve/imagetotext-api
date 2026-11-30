@@ -117,12 +117,18 @@ paths:
                 image:
                   type: string
                   format: binary
-                  description: 'File to upload (accepted: .jpg, .jpeg, .png, .gif, max 5MB)'
+                  description: >-
+                    File to upload (accepted: .jpg, .jpeg, .png, .gif, .webp,
+                    .bmp, .tiff, .heic, max 5MB)
                   x-acceptedTypes:
                     - .jpg
                     - .jpeg
                     - .png
                     - .gif
+                    - .webp
+                    - .bmp
+                    - .tiff
+                    - .heic
                   x-maxSizeMB: 5
               required:
                 - image
