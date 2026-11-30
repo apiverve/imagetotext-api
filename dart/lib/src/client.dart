@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/imagetotext?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [image] (required) - Upload an image file to extract text from (supported formats: JPG, PNG, GIF, max 5MB)
+/// * [image] (required) - Upload an image file to extract text from (supported formats: JPG, PNG, GIF, WebP, BMP, TIFF, HEIC, max 5MB)
 /// * [language] - Language of the text, as ISO 639-1 codes; comma-separate several for mixed text (e.g. en,ja). Defaults to en
 class ImagetotextClient {
   final String apiKey;
