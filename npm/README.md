@@ -58,7 +58,7 @@ This API requires a file upload. Use `executeWithFile()` to upload files:
 api.executeWithFile('/path/to/file.image', options, callback);
 ```
 
-**Accepted file types:** .jpg, .jpeg, .png, .gif
+**Accepted file types:** .jpg, .jpeg, .png, .gif, .webp, .bmp, .tiff, .heic
 **Maximum file size:** 5 MB
 
 ### Available Parameters
