@@ -11,7 +11,7 @@ namespace APIVerve.API.ImagetoText
     public class ImagetoTextQueryOptions
     {
         /// <summary>
-        /// Upload an image file to extract text from (supported formats: JPG, PNG, GIF, max 5MB)
+        /// Upload an image file to extract text from (supported formats: JPG, PNG, GIF, WebP, BMP, TIFF, HEIC, max 5MB)
         /// </summary>
         [JsonProperty("image")]
         public string Image { get; set; }
